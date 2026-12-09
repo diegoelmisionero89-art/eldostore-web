@@ -795,7 +795,7 @@
 1200,
 1200
 ],
-"origen": "https://vahzvjhrtnfcjfrmwbol.supabase.co/storage/v1/object/public/productos-fotos/optimizadas/1793229235762-owxsaxl5if.webp"
+"origen": "https://vahzvjhrtnfcjfrmwbol.supabase.co/storage/v1/object/public/productos-fotos/1796824000977-nyo5iqe7rd.jpg"
 },
 "121": {
 "medidas": [
@@ -1812,6 +1812,13 @@
 ],
 "origen": "https://vahzvjhrtnfcjfrmwbol.supabase.co/storage/v1/object/public/productos-fotos/1796747251915-jmxruqe78w.jpg"
 },
+"274": {
+"medidas": [
+1200,
+800
+],
+"origen": "https://vahzvjhrtnfcjfrmwbol.supabase.co/storage/v1/object/public/productos-fotos/1796822956420-8081smq466.jpg"
+},
 "275": {
 "medidas": [
 900,
@@ -1825,5 +1832,12 @@
 1200
 ],
 "origen": "https://vahzvjhrtnfcjfrmwbol.supabase.co/storage/v1/object/public/productos-fotos/1796688728783-qny7cgffji.jpg"
+},
+"281": {
+"medidas": [
+900,
+1200
+],
+"origen": "https://vahzvjhrtnfcjfrmwbol.supabase.co/storage/v1/object/public/productos-fotos/1796822560390-wz3xxmapv4.jpg"
 }
 }
