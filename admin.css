@@ -278,3 +278,25 @@ body:not(.modo-asociados) .solo-asociados{display:none !important}
 .vid-mkt-poster img{width:100%;height:100%;object-fit:cover;display:block;opacity:.85}
 .vid-mkt-poster span{position:absolute;inset:0;display:grid;place-items:center;color:#fff;font-size:22px;text-shadow:0 1px 4px #000}
 .vid-mkt-ver{width:180px;max-height:240px;flex:none;border-radius:10px;background:#000}
+
+/* ---------- Administrar pedidos: productos por encargo (migración 022) ---------- */
+body:not(.modo-pedidos) .solo-pedidos{display:none !important}
+.ped-aviso a{color:var(--gold);font-weight:700;white-space:nowrap}
+.ped-lista{display:flex;flex-direction:column;gap:10px}
+.ped-item{display:grid;grid-template-columns:76px minmax(0,1fr) auto;gap:12px;align-items:center;padding:10px;border:1px solid var(--line);border-radius:12px;background:var(--card)}
+.ped-item.ped-cat{grid-template-columns:minmax(0,1fr) auto}
+.ped-item.ped-off{opacity:.72}
+.ped-foto{width:76px;height:76px;border-radius:10px;background:#fff;overflow:hidden;display:flex;align-items:center;justify-content:center}
+.ped-foto img{width:100%;height:100%;object-fit:contain}
+.ped-foto span{color:#888;font-size:.72rem}
+.ped-datos{display:flex;flex-direction:column;gap:3px;min-width:0}
+.ped-nombre{overflow-wrap:anywhere}
+.ped-precio{color:var(--gold);font-weight:800}
+.ped-precio.ped-consultar{font-size:.8rem;letter-spacing:.04em;text-transform:uppercase}
+.ped-acc{display:flex;flex-wrap:wrap;gap:6px;justify-content:flex-end;max-width:330px}
+@media (max-width:700px){
+  .ped-item{grid-template-columns:64px minmax(0,1fr)}
+  .ped-foto{width:64px;height:64px}
+  .ped-acc{grid-column:1/-1;justify-content:flex-start;max-width:none}
+  .ped-item.ped-cat .ped-acc{grid-column:auto}
+}

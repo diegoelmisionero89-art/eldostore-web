@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1">
 <title>ELDOSTORE | Administración</title>
-<link rel="stylesheet" href="admin.css?v=20261201">
+<link rel="stylesheet" href="admin.css?v=20261211">
 </head>
 <body>
 
@@ -45,6 +45,7 @@
       <div class="nav-item solo-cuentas" data-view="cuentas"><span class="ico">🤝</span> Cuentas</div>
       <div class="nav-item solo-promos" data-view="tienda"><span class="ico">🏷️</span> Tienda online</div>
       <div class="nav-item solo-asociados" data-view="asociados"><span class="ico">🏪</span> Tiendas asociadas</div>
+      <div class="nav-item solo-pedidos" data-view="pedidosAdmin"><span class="ico">📋</span> Administrar pedidos</div>
       <div class="nav-item" data-view="envios"><span class="ico">🚚</span> Envíos</div>
       <div class="nav-item" data-view="reportes"><span class="ico">📈</span> Reportes</div>
       <div class="nav-item" data-view="config"><span class="ico">⚙️</span> Configuración</div>
@@ -303,6 +304,11 @@
         <div id="asociadosContenido"></div>
       </section>
 
+      <!-- ---------- ADMINISTRAR PEDIDOS: productos por encargo (solo con la migración 022) ---------- -->
+      <section class="view" id="view-pedidosAdmin">
+        <div id="pedidosAdminContenido"></div>
+      </section>
+
       <!-- ---------- CONFIGURACIÓN ---------- -->
       <section class="view" id="view-config">
         <div class="panel solo-cuentas">
@@ -367,11 +373,12 @@
 <script src="js/imagenes.js?v=20261127"></script>
 <script src="js/db.js?v=20261116"></script>
 <script src="js/auth.js"></script>
-<script src="js/ui.js?v=20261201"></script>
+<script src="js/ui.js?v=20261211"></script>
 <script src="js/fotos-producto-panel.js?v=20261130"></script>
 <script src="js/anuncios-panel.js?v=20261129"></script>
 <script src="js/asociados.js?v=20261202"></script>
 <script src="js/videos.js?v=20261202"></script>
 <script src="js/videos-panel.js?v=20261202"></script>
+<script src="js/pedidos-panel.js?v=20261211"></script>
 </body>
 </html>

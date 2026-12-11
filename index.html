@@ -9,6 +9,7 @@
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='20' fill='%23080808'/%3E%3Ctext x='50' y='68' font-family='Arial,Helvetica,sans-serif' font-weight='900' font-size='58' fill='%23d4aa4b' text-anchor='middle'%3EE%3C/text%3E%3C/svg%3E">
 <link rel="preload" as="image" href="img/banner-tecnologia.jpg" imagesrcset="img/banner-tecnologia-944.jpg 944w, img/banner-tecnologia.jpg 1888w" imagesizes="(max-width: 650px) 100vw, 62vw">
 <link rel="stylesheet" href="css/tienda.css?v=20261201">
+<link rel="stylesheet" href="css/pedidos.css?v=20261211">
 </head>
 
 <body>
@@ -65,6 +66,14 @@
     </div>
   </section>
 
+  <!-- Acceso a PEDIDOS (migración 022): solo si hay productos por encargo publicados -->
+  <a class="pd-acceso" id="pdAcceso" href="#pedidos" hidden>
+    <span class="wrap pd-acceso-in"><span class="pd-acceso-tit">PEDIDOS</span>
+      <span class="pd-acceso-txt"><b>¿No está en stock?</b> Lo conseguimos por encargo</span>
+      <span class="pd-acceso-fotos" id="pdAccesoFotos" aria-hidden="true"></span>
+      <span class="pd-acceso-ir">Ver <span aria-hidden="true">›</span></span></span>
+  </a>
+
   <div class="wrap">
     <nav class="cats" id="cats" aria-label="Categorías"></nav>
 
@@ -96,6 +105,20 @@
       <div class="skel"></div><div class="skel"></div><div class="skel"></div><div class="skel"></div>
     </div>
   </div>
+
+  <!-- PEDIDOS (migración 022): productos por encargo, sin stock. Separados del catálogo y de las Tiendas asociadas.
+       Se muestra solo si hay productos publicados. -->
+  <section class="pd-home" id="pedidosEncargo" aria-labelledby="pdTit" hidden>
+    <div class="wrap">
+      <div class="pd-home-hd">
+        <div><p class="pd-home-sello">Por encargo · sin stock</p>
+          <h2 id="pdTit">PEDIDOS</h2>
+          <p>¿No lo encontrás en el catálogo? Estos productos los conseguimos por pedido. Consultanos por WhatsApp disponibilidad, precio final y plazo de entrega.</p></div>
+        <a class="pd-ver" id="pdVer" href="#pedidos">Ver la sección <span aria-hidden="true">›</span></a>
+      </div>
+      <div class="pd-lista" id="pdLista"></div>
+    </div>
+  </section>
 
   <!-- Tiendas asociadas (migración 006): se muestra solo si hay tiendas publicadas -->
   <section class="asociadas" id="asociadas" aria-labelledby="asTit" hidden>
@@ -164,6 +187,7 @@
   <ul class="cat-list" id="catList"></ul>
   <div class="drawer-ft">
     <a href="#quiero-vender" data-close id="venderLinkMenu" class="menu-vender" hidden>Quiero vender</a>
+    <a href="#pedidos" data-close id="pdLinkMenu" class="menu-pedidos" hidden>PEDIDOS · por encargo</a>
     <a href="#tiendas" data-close id="asLinkMenu" hidden>Tiendas asociadas</a>
     <a href="#envios" data-close>Envíos y cómo comprar</a>
     <a href="#contacto" data-close>Contacto</a>
@@ -244,5 +268,6 @@ window.ELDOSTORE_CONFIG = {
 <script src="js/tienda.js?v=20261201"></script>
 <script src="js/asociadas.js?v=20261203"></script>
 <script src="js/anuncios.js?v=20261129"></script>
+<script src="js/pedidos.js?v=20261211"></script>
 </body>
 </html>
